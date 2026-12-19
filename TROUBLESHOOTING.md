@@ -60,6 +60,15 @@ The stock Qualcomm driver (Vulkan 1.3.x) lacks required formats. Fix: install a 
   silently falls back to Qualcomm with no error.
 - Older Turnip builds can silently fail to load on the Adreno 740 — use a recent one.
 
+**If a newer build makes a game worse**, switch back to the last working driver
+in Eden. Keep that ZIP and compare the same scene with the same emulator version
+before changing any other settings.
+
+If you're trying several builds, [Driver Driver](https://github.com/chosen-man/driver-driver#first-download)
+is an optional way to download the ZIPs on the RP6. In **My drivers → Log test**,
+save the game, Eden version and result against the archive. You still install
+and select the driver in Eden as above.
+
 **Eden won't save settings** (`Config file could not be saved!` in the log).
 Happens if `config.ini` was pushed over ADB — the file ends up owned by `shell` and Eden
 can't write it. Set values in the UI, or `chmod 666` the config.
